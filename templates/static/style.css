@@ -1,0 +1,22 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    margin-top:40px;
+}
+
+input,select{
+    width:250px;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+}
+
+.card{
+    width:300px;
+    margin:20px auto;
+    border:1px solid black;
+    padding:15px;
+    border-radius:10px;
+}
